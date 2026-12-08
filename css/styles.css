@@ -95,14 +95,11 @@ body {
         opacity: 1;
         color: #ffffff;
     }
-	
-.contact{
-	font-size: 18px;
+
+.contact {
+    font-size: 18px;
     color: #e3d5ca;
     font-weight: bold;
-
-}
-	
 }
 
 /* Styling for the new About Me section */
@@ -124,7 +121,6 @@ body {
         color: #e3d5ca;
         margin: 0;
     }
-
 
 /* ================= SECTION GLASS CARDS ================= */
 .section {
@@ -231,6 +227,57 @@ body {
     font-weight: 400;
 }
 
+/* ================= CAMPAIGN ROW ARROWS ================= */
+.campaign-carousel-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0 44px;
+}
+
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 56px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(20, 10, 5, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: #ffffff;
+    font-size: 28px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease, opacity 0.25s ease;
+}
+
+.carousel-arrow:hover:not(:disabled) {
+    background: rgba(212, 163, 115, 0.28);
+    color: #d4a373;
+    transform: translateY(-50%) scale(1.06);
+}
+
+.carousel-arrow:disabled {
+    opacity: 0.25;
+    cursor: default;
+}
+
+.carousel-prev {
+    left: 0;
+}
+
+.carousel-next {
+    right: 0;
+}
+
 /* ================= PORTFOLIO DISPLAY CARDS ================= */
 .lift-cards {
     display: flex;
@@ -264,10 +311,9 @@ body {
     background: #1a0f0a;
 }
 
-
 #inlineGallery .gallery-track {
     display: flex;
-    flex-wrap: nowrap; 
+    flex-wrap: nowrap;
     overflow-x: auto;
     gap: 20px;
     padding: 10px;
@@ -275,20 +321,20 @@ body {
 }
 
 #inlineGallery .lift-card {
-    flex: 0 0 300px; 
+    flex: 0 0 300px;
     scroll-snap-align: start;
-    margin-bottom: 10px; /
+    margin-bottom: 10px;
 }
 
 #inlineGallery .campaign-header {
-    margin-top: 0 !important; 
-    padding-top: 20px;       
-    text-align: center;      
+    margin-top: 0 !important;
+    padding-top: 20px;
+    text-align: center;
 }
 
 #inlineGallery .campaign-header h3 {
-    margin: 0 auto;          
-    display: inline-block;   
+    margin: 0 auto;
+    display: inline-block;
 }
 
 .lift-card img {
@@ -423,6 +469,10 @@ body {
         height: 400px;
     }
 
+    .mag-stack-horizontal.four-cards {
+        max-width: 560px;
+    }
+
 .mag-card.static-card {
     flex: 1;
     cursor: default;
@@ -482,18 +532,18 @@ body {
         color: #d4a373;
         opacity: 1;
     }
-	
-	/* Styling for the split panel */
+
+/* Styling for the split panel */
 .about-content-wrapper {
     display: flex;
-    flex-wrap: wrap; /* Allows wrapping on mobile */
+    flex-wrap: wrap;
     gap: 40px;
     text-align: left;
 }
 
 .about-half, .skills-half {
     flex: 1;
-    min-width: 300px; /* Prevents columns from getting too narrow */
+    min-width: 300px;
 }
 
 /* Responsive adjustment for mobile */
@@ -505,8 +555,8 @@ body {
 }
 
 .skill-tag {
-    background: rgba(212, 163, 115, 0.15); /* Soft brown tint */
-    color: #d4a373;                      /* Matching your accent color */
+    background: rgba(212, 163, 115, 0.15);
+    color: #d4a373;
     padding: 8px 16px;
     border-radius: 20px;
     font-size: 13px;
@@ -555,7 +605,6 @@ body {
 
 .article-img-wrapper {
     width: 300px;
-    height: 100%;
     flex-shrink: 0;
     border-radius: 12px;
     overflow: hidden;
@@ -563,10 +612,22 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+    .article-img-wrapper.stacked-imgs {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        overflow: visible;
+        background: transparent;
+        box-shadow: none;
+        border: none;
+    }
+
     .article-img-wrapper img {
+        display: block;
         width: 100%;
-        height: 100%;
+        height: auto;
         object-fit: cover;
+        border-radius: 12px;
     }
 
 .article-text {
@@ -578,6 +639,13 @@ body {
     overflow-wrap: break-word;
     word-wrap: break-word;
 }
+
+    .article-text h4 {
+        margin: 0 0 10px 0;
+        font-size: 20px;
+        font-weight: 700;
+        color: #ffffff;
+    }
 
 /* ================= SCROLLABLE GALLERY ================= */
 .campaign-gallery {
@@ -614,7 +682,6 @@ body {
         background: #d4a373;
         border-radius: 4px;
     }
-	
 
 .gallery-img {
     flex: 0 0 auto;
@@ -629,20 +696,17 @@ body {
 
 /* ================= MOCKUP GRID ================= */
 .mockup-grid .lift-card {
-    /* Remove 'height: 320px;' */
-    height: 440px; /* Match your main lift-card height */
-    width: 100%;   /* Ensure it fills the grid column */
+    height: 440px;
+    width: 100%;
 }
 
-/* Also, ensure your grid doesn't force a square shape */
 .mockup-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 32px; /* Changed from 28px to match your main campaigns */
+    gap: 32px;
     margin-top: 20px;
 }
 
-/* Responsive */
 @media (max-width: 860px) {
     .mockup-grid {
         grid-template-columns: 1fr;
@@ -708,6 +772,16 @@ body {
 
 /* ================= RESPONSIVE DESIGN ================= */
 @media (max-width: 860px) {
+    .campaign-carousel-wrapper {
+        padding: 0 34px;
+    }
+
+    .carousel-arrow {
+        width: 30px;
+        height: 46px;
+        font-size: 22px;
+    }
+
     .lift-cards {
         flex-direction: column;
         align-items: center;
@@ -774,17 +848,15 @@ body {
     .article-img-wrapper {
         width: 100%;
         max-width: 240px;
-        height: 240px;
     }
 }
 
 /* Override the shared styles only for the mock gallery */
 #inlineGallery.works-extended-panel {
-    padding-top: 10px !important; /* Reduces the top padding significantly */
-    margin-top: 20px !important;  /* Adjust if needed */
+    padding-top: 10px !important;
+    margin-top: 20px !important;
 }
 
-/* Also ensure the header inside has no extra top margin */
 #inlineGallery .campaign-header {
     margin-top: 0 !important;
     padding-top: 0 !important;
